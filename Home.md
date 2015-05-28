@@ -11,14 +11,13 @@
 
 ##2015 Schedule
 
-####21 June 2015
+####Sunday 21 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
-| 15:00     | Check in | Front Desk at McCrary Dining Hall |
-| 18:00      | Dinner      |  McCrary Dining Hall |
+| 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
 | 19:00 | Meet & Greet (optional)     |    Carriage House Classroom |
 
-####22 June 2015
+####Monday 22 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -37,7 +36,7 @@
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations  | Carriage House Classroom   |
 
-####23 June 2015
+####Tuesday 23 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -50,7 +49,7 @@
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Vince Young, University of Michigan | Carriage House Classroom   |
 
-####24 June 2015
+####Wednesday 24 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -64,7 +63,7 @@
 | 20:00 | _Guest Lecture:_ Schloss Lab, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-####25 June 2015
+####Thursday 25 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -79,4 +78,44 @@
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Ariane Peralta, East Carolina University and Kellogg Biological Station | Carriage House Classroom   |
+| 21:30 | Evening firepit | outside Carriage House   |
+
+
+####Friday 26 June 2015
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:00 | _Tutorial:_ Using APIs to access data in NCBI and MG-RAST (Jin)    |  Carriage House Classroom |
+| 10:30 | _Break_  | STRETCH  |
+| 10:45 | _Tutorial:_ Continued metagenome assembly (Josh) | Carriage House Classroom  |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Discussion:_ Experimental design in microbial ecology (Jay)  | Boat Dock   |
+| 14:00 | _Tutorial:_ Continued metagenome assembly (Josh)  | Carriage House Classroom   |
+| 15:00 | _Guest Lecture:_ Jay Lennon, Indiana University   | Carriage House Classroom |
+| 16:00 | Afternoon Break   | Hike! |
+| 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
+
+####Saturday 27 June 2015
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | _Tutorial:_ Introduction to ecological analysis in R (Stuart)    |  Carriage House Classroom |
+| 10:30 | _Break_  | Yes!  |
+|10:45 | _Tutorial:_ More R (Stuart) | Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Tutorial:_ Even more R! (Stuart)  | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
+| 18:00 | Dinner: BBQ  | Near Carriage House |
+| 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
+| 21:30 | Evening firepit | outside Carriage House   |
+
+####Sunday 28 June 2015
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 09:30 | Brunch  | Carriage House Classroom  |
+|10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michian State) | Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | Day of rest and reflection  | As you wish   |
+| 18:00 | Dinner: Thai Take-out/TBD  | Carriage House |
+| 20:00 | _Panel Discussion_  |
 | 21:30 | Evening firepit | outside Carriage House   |
