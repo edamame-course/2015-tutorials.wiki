@@ -1,11 +1,23 @@
+#Schedule EDAMAME 2015
+* [21 June 2015](#21) <br>
+* [22 June 2015](#22) <br>
+* [23 June 2015](#23) <br>
+* [24 June 2015](#24) <br>
+* [25 June 2015](#25) <br>
+* [26 June 2015](#26) <br>
+* [27 June 2015](#27) <br>
+* [28 June 2015](#28) <br>
+* [29 June 2015](#29) <br>
+* [30 June 2015](#30) <br>
+* [01 July 2015](#01) <br>
 
-####Sunday 21 June 2015
+#### <a name="21"></a> Sunday 21 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
 | 19:00 | Meet & Greet (optional)     |    Carriage House Classroom |
 
-####Monday 22 June 2015
+#### <a name="22"></a> Monday 22 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -24,7 +36,7 @@
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations  | Carriage House Classroom   |
 
-####Tuesday 23 June 2015
+#### <a name="23"></a> Tuesday 23 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -37,7 +49,7 @@
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Vince Young, University of Michigan | Carriage House Classroom   |
 
-####Wednesday 24 June 2015
+#### <a name="24"></a>  Wednesday 24 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -51,7 +63,7 @@
 | 20:00 | _Guest Lecture:_ Schloss Lab, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-####Thursday 25 June 2015
+#### <a name="25"></a> Thursday 25 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -68,8 +80,7 @@
 | 20:00 | _Guest Lecture:_ Ariane Peralta, East Carolina University and Kellogg Biological Station | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-
-####Friday 26 June 2015
+#### <a name="26"></a> Friday 26 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -83,7 +94,7 @@
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
 
-####Saturday 27 June 2015
+#### <a name="27"></a> Saturday 27 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -97,7 +108,7 @@
 | 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-####Sunday 28 June 2015
+#### <a name="28"></a> Sunday 28 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 09:30 | Brunch  | Carriage House Classroom  |
@@ -109,7 +120,7 @@
 | 21:30 | Evening firepit | outside Carriage House   |
 
 
-####Monday 29 June 2015
+#### <a name="29"></a> Monday 29 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -123,7 +134,7 @@
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Lecture:_ The wooly world of non-16S amplicon analysis (Josh) | Carriage House Classroom   |
 
-####Tuesday 30 June 2015
+#### <a name="30"></a> Tuesday 30 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -137,7 +148,7 @@
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Sarah Evans (Kellogg Biological Station)| Carriage House Classroom   |
 
-####Tuesday 30 June 2015
+#### <a name="01"></a> Wednesday 01 July 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
