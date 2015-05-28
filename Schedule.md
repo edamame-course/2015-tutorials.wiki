@@ -55,9 +55,9 @@
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | [_Tutorial:_ mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Tutorial:_ More mothuring (Schloss lab) | Carriage House Classroom   |
+| 10:45 | [_Tutorial:_ More mothuring](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab) | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ Even more mothuring! (Schloss lab)  | Carriage House Classroom   |
+| 13:15 | [_Tutorial:_ Even more mothuring!](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab)  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Schloss Lab, University of Michigan | Carriage House Classroom   |
