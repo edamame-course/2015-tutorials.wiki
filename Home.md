@@ -3,10 +3,26 @@
 ##Tutorials by topic
 * [[Terminal basics| https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md]]
 * Cloud computing
+    * Amazon EC2 start-up
+    * File transfer to the EC2
 * Amplicon analysis
+    * Assessing sequencing quality
+    * Subsampling a large dataset for developing a workflow
+    * Paired end merging (with PANDASeq)
+    * QIIME workflow:  rarefaction, building an OTU table, diversity analysis
+    * mothur workflow:  rarefaction, building an OTU table, diversity analysis
 * Shotgun metagenome analysis
+    * Quality Trimming
+    * Digital normalization
+    * Assembly with MEGAHit
+    * Annotation of assembled reads
 * R
-
+    * R basics
+    * Advanced R
+    * R visualizations
+* Using Databases
+    * Local BLAST
+    * Using APIs to access NCBI and MG-RAST data
 
 
 ##[[2015 Schedule|schedule]]
