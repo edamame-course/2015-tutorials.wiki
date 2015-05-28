@@ -13,7 +13,7 @@
 
 ####21 June 2015
 | Time       | Activity        | Location  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----:|
 | 15:00     | Check in | Front Desk at McCrary Dining Hall |
 | 18:00      | Dinner      |  McCrary Dining Hall |
 | 19:00 | Meet & Greet (optional)     |    Carriage House Classroom |
@@ -22,7 +22,7 @@
 
 ####22 June 2015
 | Time       | Activity        | Location  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome & Introductions     |  Carriage House Classroom |
 | 09:30 | _Assessment_: Front-end (STEM, LLC)    | Carriage House Classroom   |
