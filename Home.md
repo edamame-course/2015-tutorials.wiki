@@ -113,9 +113,48 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 09:30 | Brunch  | Carriage House Classroom  |
-|10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michian State) | Carriage House Classroom   |
+|10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State) | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | Day of rest and reflection  | As you wish   |
-| 18:00 | Dinner: Thai Take-out/TBD  | Carriage House |
-| 20:00 | _Panel Discussion_  |
+| 18:00 | Dinner: Thai Take-out?  | Carriage House |
+| 20:00 | _Panel Discussion:_ Ask your burning questions about analysis  |Carriage House Classroom|
 | 21:30 | Evening firepit | outside Carriage House   |
+
+
+####Monday 29 June 2015
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | _Lecture/Tutorial:_ Ribosomal Database Project (Jim Cole, Michigan State)    |  Carriage House Classroom |
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | _Tutorial:_ Xander:  assembling targeted genes from metagenomes (Jim Cole and Qiong Wang) | Carriage House Classroom  |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Guest lecture:_ Introduction to computing clusters (Matt Scholz, MSU iCER/HPCC)  | Carriage House Classroom   |
+| 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Volleyball |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | _Lecture:_ The wooly world of non-16S amplicon analysis (Josh) | Carriage House Classroom   |
+
+####Tuesday 30 June 2015
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | _Tutorial:_ Metagenome annotation wrap-up    |  Carriage House Classroom |
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | _Independent Study:_ TAs and Instructors available for troubleshooting| Carriage House Classroom  |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Guest lecture:_ Vincent Denef (University of Michigan)  | Carriage House Classroom   |
+| 14:15 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Interpretive dance |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | _Guest Lecture:_ Sarah Evans (Kellogg Biological Station)| Carriage House Classroom   |
+
+####Tuesday 30 June 2015
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | _Demo:_ Data visualization  |  Carriage House Classroom |
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | _Summative assessment:_ STEM Ed, LLC | Carriage House Classroom  |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |
