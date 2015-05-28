@@ -1,6 +1,9 @@
 # Welcome to the EDAMAME 2015-tutorials wiki!
+###Tutorials
+* [Tutorials organized by topic](#topic) <br>
+* [Tutorials organized by 2015 schedule] (#schedule) <br>
 
-##Tutorials by topic
+###<a name="topic"></a>Tutorials by topic
 * [[Terminal basics| https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md]]
 * Cloud computing
     * Amazon EC2 start-up
@@ -26,4 +29,5 @@
     * Using APIs to access NCBI and MG-RAST data
 
 
-##[[2015 Schedule|schedule]]
+###<a name="schedule"></a>Tutorials by schedule
+###[[2015 Schedule|schedule]]
