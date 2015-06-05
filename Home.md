@@ -6,7 +6,9 @@
 ***
 
 ###<a name="topic"></a>Tutorials by topic
-* [[Terminal basics| https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md]]
+* Getting around at the command line
+ * [[Terminal basics| https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md]]
+ * Automation and text matching tips
 * Cloud computing
     * Amazon EC2 start-up
     * File transfer to the EC2
