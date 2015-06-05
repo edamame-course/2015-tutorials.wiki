@@ -68,10 +68,9 @@
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | _Lecture:_ Computing workflows for biologists (Ashley)    |  Carriage House Classroom |
-| 09:30 | _Lecture:_ Data analysis and management pipelines (Josh)    |  Carriage House Classroom |
+| 09:30 | _Lecture:_ Why metagenomics is flawed and why you want to do it (Josh)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Lecture:_ Why metagenomics is flawed and why you want to do it (Josh) | Carriage House Classroom  |
-|11:30 | [_Tutorial:_ Metagenome quality trimming](insertlink) (Josh) | Carriage House Classroom   |
+| 10:45 | [_Tutorial:_ Metagenome quality trimming](insertlink) (Josh) | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Tutorial:_ Metagenome digital normalization and assembly](insertlink) (Josh)  | Carriage House Classroom   |
 | 15:00 | [_Tutorial:_ Making and using local BLAST databases](insertlink) (Josh)  | Carriage House Classroom   |
@@ -157,3 +156,4 @@
 | 10:45 | _Summative assessment:_ STEM Ed, LLC | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |
+
