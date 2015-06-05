@@ -16,6 +16,7 @@
 | ------------- |:-------------:| :-----:|
 | 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
 | 19:00 | Meet & Greet (optional)     |    Carriage House Classroom |
+Enjoy the summer solstice at the lake!
 
 #### <a name="22"></a> Monday 22 June 2015
 | Time       | Activity        | Location  |
