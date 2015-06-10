@@ -89,7 +89,7 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | [_Lecture/Tutorial:_ Start: Metagenome assembly with MEGAHit; How assembly works and how to assess the quality of the assembly using QUAST](insertlink) (Josh) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Discussion:_ [Omics in microbial ecology](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay)  | Boat Dock   |
+| 13:15 | _Discussion:_ [Misconceptions about 'Omics in microbial ecology](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay)  | Boat Dock   |
 | 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](insertlink)(Josh)  | Carriage House Classroom   |
 | 15:00 | _Guest Lecture:_ Jay Lennon, Indiana University   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
