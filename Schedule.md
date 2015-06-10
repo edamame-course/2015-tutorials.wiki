@@ -155,7 +155,8 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:30 | [_Demo:_ Data visualization](insertlink) (Ashley)  |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Group exercise_: Exploring and comparing databases (Ashley) | Carriage House Classroom  |
+| 10:45 | _Group exercise_: [Exploring and comparing databases](2015-07-01-database_questions.md)
+ (Ashley) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |
 
