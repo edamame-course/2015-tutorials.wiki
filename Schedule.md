@@ -68,13 +68,14 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | _Lecture:_ Computing workflows for biologists (Ashley)    |  Carriage House Classroom |
-| 09:30 | _Lecture:_ Why metagenomics is flawed and why you want to do it (Josh)    |  Carriage House Classroom |
+| 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley)    |  Carriage House Classroom |
+| 09:45 | _Lecture:_ Why metagenomics is flawed and why you want to do it (Josh)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ Metagenome quality trimming](insertlink) (Josh) | Carriage House Classroom   |
+| 11:15 | [_Tutorial:_ Start: Metagenome digital normalization](insertlink) (Josh)  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Tutorial:_ Metagenome digital normalization and assembly](insertlink) (Josh)  | Carriage House Classroom   |
-| 15:00 | [_Tutorial:_ Making and using local BLAST databases](insertlink) (Josh)  | Carriage House Classroom   |
+| 13:15 | [_Tutorial:_ Continue: Metagenome digital normalization](insertlink) (Josh)  | Carriage House Classroom   |
+| 14:00 | [_Lecture/Tutorial:_ Making and using local BLAST databases/Benefits of Assembly](insertlink) (Josh)  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Ariane Peralta, East Carolina University and Kellogg Biological Station | Carriage House Classroom   |
@@ -86,10 +87,10 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | [_Tutorial:_ Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin)    |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | [_Tutorial:_ Continued metagenome assembly](insertlink) (Josh) | Carriage House Classroom  |
+| 10:45 | [_Lecture/Tutorial:_ Start: Metagenome assembly with MEGAHit; How assembly works and how to assess the quality of the assembly](insertlink) (Josh) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Discussion:_ Experimental design in microbial ecology (Jay)  | Boat Dock   |
-| 14:00 | [_Tutorial:_ Continued metagenome assembly](insertlink) (Josh)  | Carriage House Classroom   |
+| 13:15 | _Discussion:_ [Experimental design in microbial ecology](insert link to papers) (Jay)  | Boat Dock   |
+| 14:30 | [_Discussion:_ Comparing metagenome assemblies using QUAST:  subsampled v. full dataset](insertlink)(Josh)  | Carriage House Classroom   |
 | 15:00 | _Guest Lecture:_ Jay Lennon, Indiana University   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
