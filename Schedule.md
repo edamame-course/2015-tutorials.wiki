@@ -141,7 +141,7 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:30 | [_Tutorial:_ Metagenome annotation wrap-up](insertlink)(Josh)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Independent Study:_ TAs and Instructors available for troubleshooting| Carriage House Classroom  |
+| 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Guest lecture:_ Vincent Denef (University of Michigan)  | Carriage House Classroom   |
 | 14:15 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
@@ -153,9 +153,9 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Demo:_ Data visualization](insertlink) (TBD)  |  Carriage House Classroom |
+| 09:30 | [_Demo:_ Data visualization](insertlink) (Ashley)  |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Summative assessment:_ STEM Ed, LLC | Carriage House Classroom  |
+| 10:45 | _Group exercise_: Exploring and comparing databases (Ashley) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |
 
