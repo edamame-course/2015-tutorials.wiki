@@ -87,10 +87,10 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | [_Tutorial:_ Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin)    |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | [_Lecture/Tutorial:_ Start: Metagenome assembly with MEGAHit; How assembly works and how to assess the quality of the assembly](insertlink) (Josh) | Carriage House Classroom  |
+| 10:45 | [_Lecture/Tutorial:_ Start: Metagenome assembly with MEGAHit; How assembly works and how to assess the quality of the assembly using QUAST](insertlink) (Josh) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Discussion:_ [Experimental design in microbial ecology](insert link to papers) (Jay)  | Boat Dock   |
-| 14:30 | [_Discussion:_ Comparing metagenome assemblies using QUAST:  subsampled v. full dataset](insertlink)(Josh)  | Carriage House Classroom   |
+| 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](insertlink)(Josh)  | Carriage House Classroom   |
 | 15:00 | _Guest Lecture:_ Jay Lennon, Indiana University   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
