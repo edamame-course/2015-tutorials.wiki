@@ -19,7 +19,7 @@
     * QIIME workflow:  rarefaction, building an OTU table, diversity analysis
     * mothur workflow:  rarefaction, building an OTU table, diversity analysis
 * Shotgun metagenome analysis
-    * Subsampling a large metagenome dataset for developing an analysis workflow
+    * [Subsampling a large metagenome dataset for developing an analysis workflow](#insertlink)
     * Quality Trimming
     * Digital normalization
     * Assembly with MEGAHit
