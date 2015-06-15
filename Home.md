@@ -11,7 +11,7 @@
  * Automation and text matching tips
 * Cloud computing
     * [Amazon EC2 start-up](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md)
-    * File transfer to the EC2
+    * [File transfer to the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md)
 * Amplicon analysis
     * Assessing sequencing quality
     * Subsampling a large amplicon dataset for developing an analysis workflow
