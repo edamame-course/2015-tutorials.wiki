@@ -10,7 +10,7 @@
  * [[Terminal basics| https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md]]
  * Automation and text matching tips
 * Cloud computing
-    * Amazon EC2 start-up
+    * [Amazon EC2 start-up](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md)
     * File transfer to the EC2
 * Amplicon analysis
     * Assessing sequencing quality
