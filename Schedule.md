@@ -26,7 +26,7 @@ Enjoy the summer solstice at the lake!
 | 09:30 | _Assessment_: Front-end (STEM, LLC)    | Carriage House Classroom   |
 | 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
-| 10:45 | [_Tutorial_: Introduction to Cloud Computing: Starting an EC2 instance](../final/2015-06-22-EC2_Startup.md) (Jackson)   | Carriage House Classroom   |
+| 10:45 | [_Tutorial_: Introduction to Cloud Computing: Starting an EC2 instance](/final/2015-06-22-EC2_Startup.md) (Jackson)   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [_Tutorial_: Introduction to the Shell](insertlink) (Josh)   | Carriage House Classroom   |
 | 14:30 | Break  | SUNSHINE!  |
