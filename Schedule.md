@@ -32,7 +32,7 @@ Enjoy the summer solstice at the lake!
 | 14:30 | Break  | SUNSHINE!  |
 | 14:45 | _Lecture_: Field guide to next generation sequencers (Josh)   | Carriage House Classroom   |
 | 15:10 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) (Jackson)   | Carriage House Classroom   |
-| 15:30 | [_Tutorial_: Quality checking your (Illumina) data](insertlink) (Siobhan)   | Carriage House Classroom   |
+| 15:30 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan)   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations  | Carriage House Classroom   |
