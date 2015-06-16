@@ -21,7 +21,7 @@
 * Shotgun metagenome analysis 
     * [Installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)    
     * Subsampling a large metagenome dataset for developing an analysis workflow
-    * Quality Trimming
+    * [Quality Trimming](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-quality_trimming.md)
     * Digital normalization
     * Assembly with MEGAHit
     * Annotation of assembled reads
