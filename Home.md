@@ -13,7 +13,7 @@
     * [Amazon EC2 start-up](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md)
     * [File transfer to the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md)
 * Amplicon analysis
-    * Assessing sequencing quality
+    * [Assessing sequencing quality](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md)
     * Subsampling a large amplicon dataset for developing an analysis workflow
     * Paired end merging (with PANDASeq)
     * QIIME workflow:  rarefaction, building an OTU table, diversity analysis
