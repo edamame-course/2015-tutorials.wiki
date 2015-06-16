@@ -18,8 +18,9 @@
     * Paired end merging (with PANDASeq)
     * QIIME workflow:  rarefaction, building an OTU table, diversity analysis
     * mothur workflow:  rarefaction, building an OTU table, diversity analysis
-* Shotgun metagenome analysis
-    * [Subsampling a large metagenome dataset for developing an analysis workflow](#insertlink)
+* Shotgun metagenome analysis 
+    * [Installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)    
+    * Subsampling a large metagenome dataset for developing an analysis workflow
     * Quality Trimming
     * Digital normalization
     * Assembly with MEGAHit
