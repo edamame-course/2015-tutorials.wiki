@@ -72,7 +72,7 @@ Enjoy the summer solstice at the lake!
 | 09:45 | _Lecture:_ Why metagenomics is flawed and why you want to do it (Josh)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ Install updates to EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)(Jackson) | Carriage House Classroom   |
-| 11:00 | [_Tutorial:_ Metagenome quality trimming](insertlink) (Josh) | Carriage House Classroom   |
+| 11:00 | [_Tutorial:_ Metagenome quality trimming](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-quality_trimming.md) (Josh) | Carriage House Classroom   |
 | 11:15 | [_Tutorial:_ Start: Metagenome digital normalization](insertlink) (Josh)  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Tutorial:_ Continue: Metagenome digital normalization](insertlink) (Josh)  | Carriage House Classroom   |
