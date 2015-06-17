@@ -14,9 +14,12 @@
     * [File transfer to the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md)
 * Amplicon analysis
     * [Assessing sequencing quality](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md)
-    * Subsampling a large amplicon dataset for developing an analysis workflow
+    * [Subsampling a large amplicon dataset for developing an analysis workflow](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-QIIME1.md)
     * Paired end merging (with PANDASeq)
     * QIIME workflow:  rarefaction, building an OTU table, diversity analysis
+       1. [Part 1](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-QIIME1.md)
+       2. Part 2
+       3. Part 3
     * mothur workflow:  rarefaction, building an OTU table, diversity analysis
 * Shotgun metagenome analysis 
     * [Installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)    
