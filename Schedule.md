@@ -26,12 +26,13 @@ Enjoy the summer solstice at the lake!
 | 09:30 | _Assessment_: Front-end (STEM, LLC)    | Carriage House Classroom   |
 | 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
-| 10:45 | [_Tutorial_: Introduction to Cloud Computing: Starting an EC2 instance](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md) (Jackson)   | Carriage House Classroom   |
+| 10:45 | [_Tutorial_: Introduction to the Shell](insertlink) (Josh)   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | [_Tutorial_: Introduction to the Shell](insertlink) (Josh)   | Carriage House Classroom   |
+| 13:00 | [_Tutorial_: Introduction to Cloud Computing: Starting an EC2 instance](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md) (Jackson) | Carriage House Classroom   |
+| 13:30 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) | Carriage House Classroom |
 | 14:30 | Break  | SUNSHINE!  |
 | 14:45 | _Lecture_: Field guide to next generation sequencers (Josh)   | Carriage House Classroom   |
-| 15:10 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) (Jackson)   | Carriage House Classroom   |
+| 15:10 | [_Tutorial_: Introduction to tmux](insertlink) (Jackson) | Carriage House Classroom   |
 | 15:30 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan)   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
@@ -159,4 +160,3 @@ Enjoy the summer solstice at the lake!
 | 10:45 | _Group exercise_: [Exploring and comparing databases](insertlink)(Ashley) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |
-
