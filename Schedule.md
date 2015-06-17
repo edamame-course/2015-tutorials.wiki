@@ -69,7 +69,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley)    |  Carriage House Classroom |
-| 09:45 | _Lecture:_ Why metagenomics is flawed and why you want to do it (Josh)    |  Carriage House Classroom |
+| 09:45 | _Discussion:_ [Metagenomics 2.0 - McMahon 2014](http://onlinelibrary.wiley.com/doi/10.1111/1758-2229.12253/full); [Overview of metagenome analysis - Sharon et al. 2013](http://genome.cshlp.org/content/23/1/111.full)   |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ Install updates to EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)(Jackson) | Carriage House Classroom   |
 | 11:00 | [_Tutorial:_ Metagenome quality trimming](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-quality_trimming.md) (Josh) | Carriage House Classroom   |
