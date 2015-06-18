@@ -44,7 +44,7 @@ Enjoy the summer solstice at the lake!
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | [_Tutorial:_ Merging paired-end reads and Introduction to QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-QIIME1.md) (Ashley)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Fresh air, coffee!   |
-| 10:45 | [_Lecture/Tutorial:_ Within-sample Diversity in QIIME](insertlink) (Ashley)  | Carriage House Classroom   |
+| 10:45 | [_Lecture/Tutorial:_ Within-sample Diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_QIIME2.md) (Ashley)  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Lecture/Tutorial:_ Comparative diversity in QIIME](insertlink) (Ashley)  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball!  |
