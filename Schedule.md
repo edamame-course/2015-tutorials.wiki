@@ -136,7 +136,7 @@ Enjoy the summer solstice at the lake!
 | 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Lecture:_ The wooly world of non-16S amplicon analysis (Josh) | Carriage House Classroom   |
+| 20:00 | _Lecture:_ Deciphering temporal patterns of rarity (Ashley) | Carriage House Classroom   |
 
 #### <a name="30"></a> Tuesday 30 June 2015
 | Time       | Activity        | Location  |
