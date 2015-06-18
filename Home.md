@@ -1,11 +1,19 @@
 # Welcome to the EDAMAME 2015-tutorials wiki!
-###Tutorials
+##Tutorials
 * [Tutorials organized by topic](#topic) <br>
 * [Tutorials organized by 2015 schedule] (#schedule) <br>
 
 ***
 
-###<a name="topic"></a>Tutorials by topic
+##<a name="topic"></a>Tutorials by Topic
+###Overarching Learning Goals
+1.  Increase computing literacy
+2.  Develop proficiency in cloud computing
+3.  Analyze microbial amplicon sequences
+4.  Analyze microbial shotgun metagenome sequences
+5.  Apply ecological statistics to analyze and interpret microbial sequencing data
+6.  Access resources provided by public sequence databases
+
 * Computing literacy
  * [Terminal basics] (https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md])
  * [tmux for remote sessions](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md)
@@ -40,7 +48,7 @@
 ***
 
 
-###<a name="schedule"></a>Tutorials by schedule
+##<a name="schedule"></a>Tutorials by schedule
 ###[[2015 Schedule|schedule]]
 ***
 
