@@ -1,7 +1,7 @@
 # Welcome to the EDAMAME 2015-tutorials wiki!
 ##Tutorials
-* [Tutorials organized by learning goals](#topic) <br>
-* [Tutorials organized by 2015 schedule] (#schedule) <br>
+* Tutorials organized by [[Learning Goals|learning goals]] <br>
+* Tutorials organized by [[2015 Schedule|schedule]] <br>
 
 ***
 ###Overarching Learning Goals
