@@ -49,7 +49,7 @@ Enjoy the summer solstice at the lake!
 | 13:15 | [_Lecture/Tutorial:_ Comparative diversity in QIIME](insertlink) (Ashley)  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball!  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Guest Lecture:_ Vince Young, University of Michigan | Carriage House Classroom   |
+| 20:00 | _Keynote Lecture:_ Vince Young, University of Michigan | Carriage House Classroom   |
 
 #### <a name="24"></a>  Wednesday 24 June 2015
 | Time       | Activity        | Location  |
