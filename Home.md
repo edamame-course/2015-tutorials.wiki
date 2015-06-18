@@ -4,8 +4,6 @@
 * [Tutorials organized by 2015 schedule] (#schedule) <br>
 
 ***
-
-##<a name="topic"></a>Learning Goals
 ###Overarching Learning Goals
 1.  Increase computing literacy
 2.  Develop proficiency in cloud computing
@@ -14,7 +12,7 @@
 5.  Apply ecological statistics to analyze and interpret microbial sequencing data
 6.  Access resources provided by public sequence databases
 
-###Tutorials organized by Learning Goals
+##<a name="topic"></a>Tutorials Organized by Learning Goals
 * Computing literacy
  * [Terminal basics] (https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md])
  * [tmux for remote sessions](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md)
@@ -49,7 +47,7 @@
 ***
 
 
-##<a name="schedule"></a>Tutorials organized by Schedule
+##<a name="schedule"></a>Tutorials Organized by Schedule
 ###[[2015 Schedule|schedule]]
 ***
 
