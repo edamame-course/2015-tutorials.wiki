@@ -23,7 +23,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome & Introductions     |  Carriage House Classroom |
-| 09:30 | _Assessment_: Front-end (STEM, LLC)    | Carriage House Classroom   |
+| 09:30 | _Assessment_: Front-end (STEM Ed, LLC)    | Carriage House Classroom   |
 | 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 10:45 | [_Tutorial_: Introduction to the Shell](insertlink) (Paul)   | Carriage House Classroom   |
