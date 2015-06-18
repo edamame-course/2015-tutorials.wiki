@@ -21,7 +21,7 @@
        1. [Part 1: Building an OTU Table](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-QIIME1.md)
        2. [Part 2: Within-Sample Diversity and visualizations](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_QIIME2.md)
        3. Part 3: Comparative Diversity and OTU table export
-    * mothur workflow:  rarefaction, building an OTU table, diversity analysis
+    * [mothur workflow](http://www.mothur.org/wiki/MiSeq_SOP)
 * Shotgun metagenome analysis 
     * [Installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)    
     * Subsampling a large metagenome dataset for developing an analysis workflow
