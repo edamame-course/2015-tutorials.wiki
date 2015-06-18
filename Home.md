@@ -12,6 +12,8 @@
 5.  Apply ecological statistics to analyze and interpret microbial sequencing data
 6.  Access resources provided by public sequence databases
 
+***
+
 ##<a name="topic"></a>Tutorials Organized by Learning Goals
 * Computing literacy
  * [Terminal basics] (https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md])
