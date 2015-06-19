@@ -24,9 +24,9 @@ Enjoy the summer solstice at the lake!
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome & Introductions     |  Carriage House Classroom |
 | 09:30 | _Assessment_: Front-end (STEM Ed, LLC)    | Carriage House Classroom   |
-| 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
+| 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (**Ashley**)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
-| 10:45 | [_Tutorial_: Introduction to the Shell](insertlink) (Paul)   | Carriage House Classroom   |
+| 10:45 | [_Tutorial_: Introduction to the Shell](insertlink) (Paul) <br> Co-Instructor Sang-Hoon, Scribe: Jackson   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [_Tutorial_: Introduction to Cloud Computing: Starting an EC2 instance](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md) (Jackson) | Carriage House Classroom   |
 | 13:30 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) | Carriage House Classroom |
