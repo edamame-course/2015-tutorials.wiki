@@ -1,7 +1,7 @@
 
 ##<a name="topic"></a>Tutorials Organized by Learning Goals
 * Computing literacy
- * [Terminal basics] (https://github.com/edamame-course/2015-tutorials/blob/master/draft/josh/introduction_to_the_shell.md])
+ * [Shell] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-introduction_to_the_shell.md)
  * [tmux for remote sessions](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md)
  * Automation and text matching tips
 * Cloud computing
