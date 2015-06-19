@@ -2,6 +2,7 @@
 ##Tutorials
 * Tutorials organized by [[Learning Goals|learning goals]] <br>
 * Tutorials organized by [[2015 Schedule|schedule]] <br>
+* Course [Etherpad](https://edamame2015.etherpad.mozilla.org/1)
 
 ***
 ##Overarching Learning Goals
