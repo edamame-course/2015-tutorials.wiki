@@ -24,7 +24,7 @@ Enjoy the summer solstice at the lake!
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome & Introductions     |  Carriage House Classroom |
 | 09:30 | _Assessment_: Front-end (STEM Ed, LLC)    | Carriage House Classroom   |
-| 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (**Ashley**)   | Carriage House Classroom   |
+| 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 10:45 | [_Tutorial_: Introduction to the Shell](insertlink) (Paul) <br> Co-Instructor Sang-Hoon, Scribe: Jackson   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
@@ -88,12 +88,12 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Tutorial:_ Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin)    |  Carriage House Classroom |
+| 09:00 | [_Tutorial:_ Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin) <br> Co-Instructor Ashley; Scribe: Paul   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | [_Lecture/Tutorial:_ Continue: Metagenome assembly with MEGAHit; How assembly works and how to assess the quality of the assembly using QUAST](insertlink) (Jackson) | Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](insertlink) (Jackson) <br> Co-Instructor Jin, Scribe: Siobhan| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Discussion:_ [Misconceptions about 'Omics in microbial ecology - Prosser 2015](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay)  | Boat Dock   |
-| 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](insertlink)(Jackson)  | Carriage House Classroom   |
+| 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](insertlink)(Jackson) <br> Co-Instructor: Jin; Scribe: Sang-Hoon | Carriage House Classroom   |
 | 15:00 | _Guest Lecture:_ Jay Lennon, Indiana University   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
@@ -102,11 +102,11 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Tutorial:_ Introduction to ecological analysis in R](insertlink) (Stuart)    |  Carriage House Classroom |
+| 09:30 | [_Tutorial:_ Introduction to ecological analysis in R](insertlink) (Stuart)  <br> Co-Instructor Ashley; Scribe: Siobhan  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
-|10:45 | [_Tutorial:_ More R](insert link) (Stuart) | Carriage House Classroom   |
+|10:45 | [_Tutorial:_ More R](insert link) (Stuart) <br> Co-Instructor Ashley;  Scribe: Jackson  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Tutorial:_ Even more R!](insertlink) (Stuart)  | Carriage House Classroom   |
+| 13:15 | [_Tutorial:_ Even more R!](insertlink) (Stuart) <br> Co-Instructor Ashley; Scribe: Sang-Hoon   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
 | 18:00 | Dinner: BBQ  | Near Carriage House |
 | 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
