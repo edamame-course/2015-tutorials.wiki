@@ -42,11 +42,11 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00      | [_Tutorial:_ Merging paired-end reads and Introduction to QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md) (Ashley)    |  Carriage House Classroom |
+| 09:00      | [_Tutorial:_ Merging paired-end reads and Introduction to QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md) (Ashley) <br> Co-Instructor Jackson, Scribe: Siobhan    |  Carriage House Classroom |
 | 10:30 | _Break_  | Fresh air, coffee!   |
-| 10:45 | [_Lecture/Tutorial:_ Within-sample Diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md) (Ashley)  | Carriage House Classroom   |
+| 10:45 | [_Lecture/Tutorial:_ Within-sample Diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md) (Ashley) <br> Co-Instructor Siobhan, Scribe: Sang-Hoon  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Lecture/Tutorial:_ Comparative diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME3.md) (Ashley)  | Carriage House Classroom   |
+| 13:15 | [_Lecture/Tutorial:_ Comparative diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME3.md) (Ashley) <br> Co-Instructor Sang-Hoon, Scribe: Jackson  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball!  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Keynote Lecture:_ Vince Young, University of Michigan | Carriage House Classroom   |
@@ -55,7 +55,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00      | [_Tutorial:_ mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab)    |  Carriage House Classroom |
+| 09:00      | [_Tutorial:_ mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab)   |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ More mothuring](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab) | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
@@ -72,13 +72,13 @@ Enjoy the summer solstice at the lake!
 | 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley)    |  Carriage House Classroom |
 | 09:45 | _Discussion:_ [Metagenomics 2.0 - McMahon 2014](http://onlinelibrary.wiley.com/doi/10.1111/1758-2229.12253/full); [Overview of metagenome analysis - Sharon et al. 2013](http://genome.cshlp.org/content/23/1/111.full) (Siobhan)|  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | [_Tutorial:_ Install updates to EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)(Jackson) | Carriage House Classroom   |
-| 11:00 | [_Tutorial:_ Metagenome quality trimming](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-quality_trimming.md) (Jackson, Aaron) | Carriage House Classroom   |
-| 11:15 | [_Tutorial:_ Start: Metagenome digital normalization](insertlink) (Jackson, Aaron)  | Carriage House Classroom   |
+| 10:45 | [_Tutorial:_ Install updates to EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)(Jackson)<br> Co-Instructor Ashley, Scribe: Jin  | Carriage House Classroom   |
+| 11:00 | [_Tutorial:_ Metagenome quality trimming](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-quality_trimming.md) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Siobhan  | Carriage House Classroom   |
+| 11:15 | [_Tutorial:_ Start: Metagenome digital normalization](insertlink) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Tutorial:_ Continue: Metagenome digital normalization](insertlink) (Jackson, Aaron)  | Carriage House Classroom   |
-| 14:00 | [_Lecture/Tutorial:_ Making and using local BLAST databases/Benefits of Assembly](insertlink) (Jin)  | Carriage House Classroom   |
-| 15:45 | [_Tutorial:_ Start assembly](insertlink) (Jackson, Aaron)  | Carriage House Classroom   |
+| 13:15 | [_Tutorial:_ Continue: Metagenome digital normalization](insertlink) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Siobhan  | Carriage House Classroom   |
+| 14:00 | [_Lecture/Tutorial:_ Making and using local BLAST databases/Benefits of Assembly](insertlink) (Jin) <br> Co-Instructor Jackson, Scribe: Ashley | Carriage House Classroom   |
+| 15:45 | [_Tutorial:_ Assembly](insertlink) (Jackson) <br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Ariane Peralta, East Carolina University and Kellogg Biological Station | Carriage House Classroom   |
