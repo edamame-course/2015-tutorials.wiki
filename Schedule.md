@@ -28,12 +28,12 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 10:45 | [_Tutorial_: Introduction to the Shell](insertlink) (Paul) <br> Co-Instructor Sang-Hoon, Scribe: Jackson   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | [_Tutorial_: Introduction to Cloud Computing: Starting an EC2 instance](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md) (Jackson) | Carriage House Classroom   |
-| 13:30 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) | Carriage House Classroom |
+| 13:00 | [_Tutorial_: Introduction to Cloud Computing: Starting an EC2 instance](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md) (Jackson)<br> Co-Instructor Siobhan, Scribe: Ashley  | Carriage House Classroom   |
+| 13:30 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) (Jackson)<br> Co-Instructor Siobhan, Scribe: Ashley  | Carriage House Classroom |
 | 14:30 | Break  | SUNSHINE!  |
 | 14:45 | _Movie!_: How sequencing works (Siobhan)   | Carriage House Classroom   |
-| 15:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Jackson) | Carriage House Classroom   |
-| 15:30 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan)   | Carriage House Classroom   |
+| 15:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Jackson)<br> Co-Instructor Ashley, Scribe: Sang-Hoon  | Carriage House Classroom   |
+| 15:30 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan) <br> Co-Instructor Jackson, Scribe: Paul   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |
