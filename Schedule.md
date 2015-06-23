@@ -42,7 +42,8 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00      | [_Tutorial:_ Merging paired-end reads and Introduction to QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md) (Ashley) <br> Co-Instructor Jackson, Scribe: Siobhan    |  Carriage House Classroom |
+| 09:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Jackson)<br> Co-Instructor Ashley, Scribe: Sang-Hoon  | Carriage House Classroom   |
+| 09:30      | [_Tutorial:_ Merging paired-end reads and Introduction to QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md) (Ashley) <br> Co-Instructor Jackson, Scribe: Siobhan    |  Carriage House Classroom |
 | 10:30 | _Break_  | Fresh air, coffee!   |
 | 10:45 | [_Lecture/Tutorial:_ Within-sample Diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md) (Ashley) <br> Co-Instructor Siobhan, Scribe: Sang-Hoon  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
