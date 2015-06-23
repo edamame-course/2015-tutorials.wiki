@@ -78,7 +78,7 @@ Enjoy the summer solstice at the lake!
 | 11:15 | [_Tutorial:_ Start: Metagenome digital normalization](insertlink) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Tutorial:_ Continue: Metagenome digital normalization](insertlink) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Siobhan  | Carriage House Classroom   |
-| 14:00 | [_Lecture/Tutorial:_ Making and using local BLAST databases/Benefits of Assembly](insertlink) (Jin) <br> Co-Instructor Jackson, Scribe: Ashley | Carriage House Classroom   |
+| 14:00 | [_Lecture/Tutorial:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) (Jin) <br> Co-Instructor Jackson, Scribe: Ashley | Carriage House Classroom   |
 | 15:45 | [_Tutorial:_ Assembly](insertlink) (Jackson) <br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
