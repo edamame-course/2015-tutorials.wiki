@@ -45,9 +45,9 @@ Enjoy the summer solstice at the lake!
 | 09:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Jackson)<br> Co-Instructor Ashley, Scribe: Sang-Hoon  | Carriage House Classroom   |
 | 09:30      | [_Tutorial:_ Merging paired-end reads and Introduction to QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md) (Ashley) <br> Co-Instructor Jackson, Scribe: Siobhan    |  Carriage House Classroom |
 | 10:30 | _Break_  | Fresh air, coffee!   |
-| 10:45 | [_Lecture](https://github.com/edamame-course/docs/blob/gh-pages/extra/Presentations/2015-06-23_Ashley_QIIME.pptx)/[Tutorial:_ Within-sample Diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md) (Ashley) <br> Co-Instructor Siobhan, Scribe: Sang-Hoon  | Carriage House Classroom   |
+| 10:45 | [Lecture](https://github.com/edamame-course/docs/blob/gh-pages/extra/Presentations/2015-06-23_Ashley_QIIME.pptx)/[Tutorial]:_ Within-sample Diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md) (Ashley) <br> Co-Instructor Siobhan, Scribe: Sang-Hoon  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Lecture](https://github.com/edamame-course/docs/blob/gh-pages/extra/Presentations/2015-06-23_Ashley_QIIME.pptx)/[Tutorial]:_ Comparative diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME3.md) (Ashley) <br> Co-Instructor Sang-Hoon, Scribe: Jackson  | Carriage House Classroom   |
+| 13:15 | [Lecture](https://github.com/edamame-course/docs/blob/gh-pages/extra/Presentations/2015-06-23_Ashley_QIIME.pptx)/[Tutorial]:_ Comparative diversity in QIIME](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME3.md) (Ashley) <br> Co-Instructor Sang-Hoon, Scribe: Jackson  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball!  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Keynote Lecture:_ Vince Young, University of Michigan | Carriage House Classroom   |
