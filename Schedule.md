@@ -56,7 +56,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00      | [_Lecture_](http://pschloss.github.io/talks/2015_06_23_EDAMAME.html#1) [_Tutorial:_ mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab)   |  Carriage House Classroom |
+| 09:00      | [_Lecture_](http://pschloss.github.io/talks/2015_06_23_EDAMAME.html#1)<br>[_Tutorial:_ mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab)   |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ More mothuring](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss lab) | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
