@@ -28,7 +28,7 @@
     * Advanced R
     * R visualizations
 * Using Databases
-    * Local BLAST
+    * [Local BLAST](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md)
     * Using APIs to access NCBI and MG-RAST data
 
 ***
