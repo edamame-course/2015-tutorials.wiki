@@ -23,6 +23,7 @@
     * Digital normalization
     * Assembly with MEGAHit
     * Annotation of assembled reads
+    * [Xander for targeted gene assembly](https://github.com/rdpstaff/Xander_assembler)
 * Ecological Statistics with R
     * R basics
     * Advanced R
