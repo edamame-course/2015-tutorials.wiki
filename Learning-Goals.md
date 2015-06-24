@@ -10,7 +10,7 @@
 * Microbial amplicon analysis
     * [Assessing sequencing quality](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md)
     * [Subsampling a large amplicon dataset for developing an analysis workflow](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-QIIME1.md#pandaseq)
-    * [Paired end merging (with PANDASeq)](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#pandaseq)
+    * [Paired end merging (with PANDASeq)](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#pandaseq1)
     * QIIME workflow:  rarefaction, building an OTU table, diversity analysis
        1. [Part 1: Building an OTU Table](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md)
        2. [Part 2: Within-Sample Diversity and visualizations](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md)
