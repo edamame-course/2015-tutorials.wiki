@@ -78,7 +78,6 @@ Enjoy the summer solstice at the lake!
 | 11:15 | [_Tutorial:_ Start: Metagenome digital normalization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Tutorial:_ Continue: Metagenome digital normalization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Siobhan  | Carriage House Classroom   |
-| 14:00 | [_Lecture/Tutorial:_ | Carriage House Classroom   |
 | 15:45 | [_Tutorial:_ Assembly](insertlink) (Jackson) <br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
@@ -89,7 +88,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Tutorial:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) and Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin) <br> Co-Instructor Jackson, Scribe: Paul   |  Carriage House Classroom |
+| 09:00 | [_Tutorial:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) and [Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin) <br> Co-Instructor Jackson, Scribe: Paul   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](insertlink) (Jackson) <br> Co-Instructor Jin, Scribe: Siobhan| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
