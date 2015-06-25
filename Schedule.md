@@ -78,7 +78,7 @@ Enjoy the summer solstice at the lake!
 | 11:15 | [_Tutorial:_ Start: Metagenome digital normalization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Tutorial:_ Continue: Metagenome digital normalization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) (Jackson)<br> Co-Instructor Aaron, Jin, Scribe: Siobhan  | Carriage House Classroom   |
-| 15:45 | [_Tutorial:_ Assembly](insertlink) (Jackson) <br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
+| 15:45 | [_Tutorial:_ Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (Jackson) <br> Co-Instructor Aaron, Jin, Scribe: Paul  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Ariane Peralta, East Carolina University and Kellogg Biological Station | Carriage House Classroom   |
