@@ -88,7 +88,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Tutorial:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) and [Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin) <br> Co-Instructor Jackson, Scribe: Paul   |  Carriage House Classroom |
+| 09:00 | [_Tutorials:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) and [Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin) <br> Co-Instructor Jackson, Scribe: Paul   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](insertlink) (Jackson) <br> Co-Instructor Jin, Scribe: Siobhan| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
