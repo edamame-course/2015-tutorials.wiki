@@ -14,3 +14,8 @@
 6.  Access resources provided by public sequence databases
 
 ***
+##General resources - other places to find intro materials and general help
+* [sciKitBio](http://scikit-bio.org/)
+* [SEQAnswers](http://seqanswers.com/)
+* [BioStars](https://www.biostars.org/)
+* [StackOverflow](http://stackoverflow.com/)
