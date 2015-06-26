@@ -90,7 +90,7 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | [_Tutorials:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) and [Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin) <br> Co-Instructor Jackson, Scribe: Paul   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](insertlink) (Jackson) <br> Co-Instructor Jin, Scribe: Siobhan| Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (Jackson) <br> Co-Instructor Jin, Scribe: Siobhan| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Discussion:_ [Misconceptions about 'Omics in microbial ecology - Prosser 2015](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay)  | Boat Dock   |
 | 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](insertlink)(Jackson) <br> Co-Instructor: Jin; Scribe: Sang-Hoon | Carriage House Classroom   |
