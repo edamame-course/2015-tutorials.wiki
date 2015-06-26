@@ -93,7 +93,7 @@ Enjoy the summer solstice at the lake!
 | 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (Jackson) <br> Co-Instructor Jin, Scribe: Siobhan| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Discussion:_ [Misconceptions about 'Omics in microbial ecology - Prosser 2015](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay)  | Boat Dock   |
-| 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](insertlink)(Jackson) <br> Co-Instructor: Jin; Scribe: Sang-Hoon | Carriage House Classroom   |
+| 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-26-MG_Annotation_Prokka.md)(Jackson) <br> Co-Instructor: Jin; Scribe: Sang-Hoon | Carriage House Classroom   |
 | 15:00 | _Guest Lecture:_ Jay Lennon, Indiana University   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
