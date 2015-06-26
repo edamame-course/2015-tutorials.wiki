@@ -20,9 +20,9 @@
     * [Installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)    
     * Subsampling a large metagenome dataset for developing an analysis workflow
     * [Quality Trimming](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-quality_trimming.md)
-    * Digital normalization
-    * Assembly with MEGAHit
-    * Annotation of assembled reads
+    * [Digital normalization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md)
+    * [Assembly with MEGAHit](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md)
+    * [Annotation of assembled reads](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-26-MG_Annotation_Prokka.md)
     * [Xander for targeted gene assembly](https://github.com/rdpstaff/Xander_assembler)
 * Ecological Statistics with R
     * R basics
