@@ -25,7 +25,7 @@
     * [Annotation of assembled reads](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-26-MG_Annotation_Prokka.md)
     * [Xander for targeted gene assembly](https://github.com/rdpstaff/Xander_assembler)
 * Ecological Statistics with R
-    * [R basics](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-26-Jones_R.md)
+    * [R basics](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md)
     * R visualizations
 * Using Databases
     * [Local BLAST](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md)
