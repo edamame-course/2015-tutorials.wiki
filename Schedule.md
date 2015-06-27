@@ -136,7 +136,8 @@ Enjoy the summer solstice at the lake!
 | 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Lecture:_ Deciphering temporal patterns of rarity (Ashley) | Carriage House Classroom   |
+| 20:00 | _Guest Lecture:_ Sarah Evans (Kellogg Biological Station)| Carriage House Classroom   |
+
 
 #### <a name="30"></a> Tuesday 30 June 2015
 | Time       | Activity        | Location  |
@@ -151,7 +152,7 @@ Enjoy the summer solstice at the lake!
 | 14:15 | Choose your own adventure! Independent Study with TAs and instructors available OR demonstration/discussion of GitHub use | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Interpretive dance |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Guest Lecture:_ Sarah Evans (Kellogg Biological Station)| Carriage House Classroom   |
+| 20:00 | _Lecture:_ Deciphering temporal patterns of rarity (Ashley) | Carriage House Classroom   |
 
 #### <a name="01"></a> Wednesday 01 July 2015
 | Time       | Activity        | Location  |
