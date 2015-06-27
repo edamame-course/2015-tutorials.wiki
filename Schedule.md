@@ -143,6 +143,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:30 | [_Tutorial:_ Metagenome annotation wrap-up](insertlink)(Jackson, Aaron)    |  Carriage House Classroom |
+| 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (Aaron) | Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
