@@ -106,7 +106,7 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | Yes!  |
 |10:45 | [_Tutorial:_ More R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart) <br> Co-Instructor Ashley;  Scribe: Jackson  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Tutorial:_ Even more R!](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart) <br> Co-Instructor Ashley; Scribe: Sang-Hoon   | Carriage House Classroom   |
+| 13:15 | _Tutorial:_ [Even more R!](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) [R script](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/mvExercise2015.R) (Stuart) <br> Co-Instructor Ashley; Scribe: Sang-Hoon   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
 | 18:00 | Dinner: BBQ  | Near Carriage House |
 | 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
