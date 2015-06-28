@@ -4,6 +4,7 @@
  * [Shell] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-introduction_to_the_shell.md)
  * [tmux for remote sessions](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md)
  * Automation and text matching tips
+ * [Getting started with GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md)
 * Cloud computing
     * [Amazon EC2 start-up](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md)
     * [File transfer to the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md)
