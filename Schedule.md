@@ -132,7 +132,7 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/rdpstaff/Xander_assembler) (Jim Cole and Qiong Wang) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Guest lecture:_ Introduction to computing clusters (Matt Scholz, MSU iCER/HPCC)  | Carriage House Classroom   |
+| 13:15 | _Guest lecture:_ [Introduction to computing clusters](http://tinyurl.com/o5vscqw) (Matt Scholz, MSU iCER/HPCC)  | Carriage House Classroom   |
 | 15:00 | _Independent Study:_ TAs and instructors available; Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
