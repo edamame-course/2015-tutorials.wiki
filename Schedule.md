@@ -115,7 +115,7 @@ Enjoy the summer solstice at the lake!
 #### <a name="28"></a> Sunday 28 June 2015
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
-| 09:30 | Brunch; _Bonus:_ [Intro to Git](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md)  | Carriage House Classroom  |
+| 09:30 | Brunch | Carriage House Classroom  |
 |10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State) | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | Day of rest and reflection  | As you wish   |
@@ -133,7 +133,7 @@ Enjoy the summer solstice at the lake!
 | 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/rdpstaff/Xander_assembler) (Jim Cole and Qiong Wang) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Guest lecture:_ Introduction to computing clusters (Matt Scholz, MSU iCER/HPCC)  | Carriage House Classroom   |
-| 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
+| 15:00 | _Independent Study:_ TAs and instructors available; Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Sarah Evans (Kellogg Biological Station)| Carriage House Classroom   |
