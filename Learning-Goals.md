@@ -18,7 +18,7 @@
     * [mothur workflow](http://www.mothur.org/wiki/MiSeq_SOP)
 * Microbial shotgun metagenome analysis 
     * [Installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)    
-    * Subsampling a large metagenome dataset for developing an analysis workflow
+    * [Demo: using seqtk for subsampling a large metagenome dataset for developing an analysis workflow](https://github.com/edamame-course/2015-tutorials/blob/master/demos/Creating_SubSampled_mg_Data.sh)
     * [Quality Trimming](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-quality_trimming.md)
     * [Digital normalization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md)
     * [Assembly with MEGAHit](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md)
