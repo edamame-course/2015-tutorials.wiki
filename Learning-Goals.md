@@ -30,6 +30,6 @@
     * [Visualizations Demo](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-07-01-VisualizationDemo.md)
 * Using Databases
     * [Local BLAST](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md)
-    * Using APIs to access NCBI and MG-RAST data
+    * [Using APIs to access NCBI and MG-RAST data](http://adina-howe.readthedocs.org/en/latest/ncbi/)
 
 ***
