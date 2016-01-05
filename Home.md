@@ -2,6 +2,8 @@
 ##Overview
 Explorations in Data Analysis for Metagenomic Advances in Microbial Ecology (EDAMAME) is a workshop at Michigan State University, affiliated with the Center for Microbial Ecology.
 
+*UPDATE*:  The 2016 workshop will be held at Kellogg Biological Station from 10-20 July, 2016.  We'll be opening for applications in mid-winter.  There will be a modest room and board AND workshop fee charged this year.
+
 The 2015 workshop is past, but if you would like to be added to a mailing list to receive information about the 2016 workshop, please fill out this [form](https://docs.google.com/forms/d/1jGW2sQOtr2Lgq02cU58OAAmU18XOF9-_L4VnqNzwsBA/viewform?usp=send_form).
 
 ##Tutorials
