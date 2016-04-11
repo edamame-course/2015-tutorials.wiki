@@ -1,6 +1,6 @@
 #Please note:  The schedule is currently being finalized for #EDAMAME2016.  All is subject to change.
 
-#Schedule EDAMAME 2015
+#Schedule EDAMAME 2016
 * [10 July 2016](#21) <br>
 * [11 July 2016](#22) <br>
 * [12 July 2016](#23) <br>
