@@ -54,7 +54,7 @@ Enjoy the summer solstice at the lake!
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Keynote Lecture:_ TBD | Carriage House Classroom   |
 
-#### <a name="24"></a>  Wednesday 24 June 2015
+#### <a name="24"></a>  Wednesday 13 July 2016 -  Amplicon Festival Day!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -68,7 +68,7 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ Schloss Lab, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-#### <a name="25"></a> Thursday 25 June 2015
+#### <a name="25"></a> Thursday 14 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -86,7 +86,7 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ Ariane Peralta, East Carolina University and Kellogg Biological Station | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-#### <a name="26"></a> Friday 26 June 2015
+#### <a name="26"></a> Friday 15 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -100,7 +100,7 @@ Enjoy the summer solstice at the lake!
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
 
-#### <a name="27"></a> Saturday 27 June 2015
+#### <a name="27"></a> Saturday 16 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -114,7 +114,7 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-#### <a name="28"></a> Sunday 28 June 2015
+#### <a name="28"></a> Sunday 17 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 09:30 | Brunch | Carriage House Classroom  |
@@ -126,7 +126,7 @@ Enjoy the summer solstice at the lake!
 | 21:30 | Evening firepit | outside Carriage House   |
 
 
-#### <a name="29"></a> Monday 29 June 2015
+#### <a name="29"></a> Monday 18 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -141,7 +141,7 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ Sarah Evans (Kellogg Biological Station)| Carriage House Classroom   |
 
 
-#### <a name="30"></a> Tuesday 30 June 2015
+#### <a name="30"></a> Tuesday 19 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -156,7 +156,7 @@ Enjoy the summer solstice at the lake!
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Lecture:_ Deciphering temporal patterns of rarity (Ashley) | Carriage House Classroom   |
 
-#### <a name="01"></a> Wednesday 01 July 2015
+#### <a name="01"></a> Wednesday 20 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
