@@ -85,17 +85,17 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-#### <a name="26"></a> Friday 15 July 2016
+#### <a name="26"></a> Friday 15 July 2016  More Metagenome awesomeness (?)
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Tutorials:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) and [Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (Jin) <br> Co-Instructor Jackson, Scribe: Paul   |  Carriage House Classroom |
+| 09:00 | [_Tutorials:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) and [Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (TBD) <br> Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (Jackson) <br> Co-Instructor Jin, Scribe: Siobhan| Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (TBD) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Discussion:_ [Misconceptions about 'Omics in microbial ecology - Prosser 2015](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay)  | Boat Dock   |
-| 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-26-MG_Annotation_Prokka.md)(Jackson) <br> Co-Instructor: Jin; Scribe: Sang-Hoon | Carriage House Classroom   |
-| 15:00 | _Guest Lecture:_ Jay Lennon, Indiana University   | Carriage House Classroom |
+| 13:15 | _Discussion:_ [Misconceptions about 'Omics in microbial ecology - Prosser 2015](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay ?)  | Boat Dock   |
+| 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-26-MG_Annotation_Prokka.md)(TBD) <br> Co-Instructor: TBD; Scribe: TBD | Carriage House Classroom   |
+| 15:00 | _Guest Lecture:_ Jay Lennon - ?, Indiana University   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
 
@@ -103,14 +103,14 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Tutorial:_ Introduction to ecological analysis in R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart)  <br> Co-Instructor Ashley; Scribe: Siobhan  |  Carriage House Classroom |
+| 09:30 | [_Tutorial:_ Introduction to ecological analysis in R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart)  <br> Co-Instructor Ashley; Scribe: TBD  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
-|10:45 | [_Tutorial:_ More R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart) <br> Co-Instructor Ashley;  Scribe: Jackson  | Carriage House Classroom   |
+|10:45 | [_Tutorial:_ More R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart) <br> Co-Instructor Ashley;  Scribe: TBD  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ [Even more R!](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) [R script](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/mvExercise2015.R) (Stuart) <br> Co-Instructor Ashley; Scribe: Sang-Hoon   | Carriage House Classroom   |
+| 13:15 | _Tutorial:_ [Even more R!](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) [R script](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/mvExercise2015.R) (Stuart) <br> Co-Instructor Ashley; Scribe: TBD   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
 | 18:00 | Dinner: BBQ  | Near Carriage House |
-| 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
+| 20:00 | _Guest Lecture:_ Stuart Jones - ?, University of Notre Dame| Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 #### <a name="28"></a> Sunday 17 July 2016
@@ -131,36 +131,36 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:30 | _Lecture/Demo:_ Ribosomal Database Project (Jim Cole, Michigan State)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/rdpstaff/Xander_assembler) (Jim Cole and Qiong Wang) | Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/rdpstaff/Xander_assembler) (Taylor) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Guest lecture:_ [Introduction to computing clusters](http://tinyurl.com/o5vscqw) (Matt Scholz, MSU iCER/HPCC)  | Carriage House Classroom   |
+| 13:15 | _Guest lecture:_ [Introduction to computing clusters](http://tinyurl.com/o5vscqw) (Matt Scholz, MSU iCER/HPCC) OMIT? | Carriage House Classroom   |
 | 15:00 | _Independent Study:_ TAs and instructors available; Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Guest Lecture:_ Sarah Evans (Kellogg Biological Station)| Carriage House Classroom   |
+| 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
 
 
 #### <a name="30"></a> Tuesday 19 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Tutorial:_ Metagenome annotation wrap-up](insertlink)(Jackson, Aaron)    |  Carriage House Classroom |
-| 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (Aaron) | Carriage House Classroom |
+| 09:30 | [_Tutorial:_ Intro to GitHub](insertlink)(TBD)    |  Carriage House Classroom |
+| 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (TBD) | Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Guest lecture:_ Vincent Denef (University of Michigan)  | Carriage House Classroom   |
-| 14:15 | Choose your own adventure! Independent Study with TAs and instructors available OR demonstration/discussion of GitHub use | Carriage House Classroom   |
+| 13:15 | _Guest lecture:_ TBD  | Carriage House Classroom   |
+| 14:15 | Choose your own adventure! Independent Study with TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Interpretive dance |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Lecture:_ Deciphering temporal patterns of rarity (Ashley) | Carriage House Classroom   |
+| 20:00 | _Lecture:_ TBD (Ashley ?) | Carriage House Classroom   |
 
 #### <a name="01"></a> Wednesday 20 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Demo:_ Data visualization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-07-01-VisualizationDemo.md) (Ashley, Rachel)  |  Carriage House Classroom |
+| 09:30 | [_Demo:_ Data visualization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-07-01-VisualizationDemo.md) (Ashley)  - we could replace this with more R-ing  |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Group exercise_: [Exploring and comparing databases](https://github.com/edamame-course/2015-tutorials/blob/master/demos/2015-07-01-database_questions.md)(Ashley) | Carriage House Classroom  |
+| 10:45 | _Group exercise_: [Exploring and comparing databases](https://github.com/edamame-course/2015-tutorials/blob/master/demos/2015-07-01-database_questions.md)(TBD) - not so awesome, but nice "cool down" activity | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |
