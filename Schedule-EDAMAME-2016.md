@@ -144,7 +144,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Tutorial:_ Intro to GitHub](insertlink)(TBD)   THis is a a short time block for this tutorial, probably at least an hr needed |  Carriage House Classroom |
+| 09:30 | OPEN or maybe MG-Rast or alternative needs more time? |  Carriage House Classroom |
 | 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (TBD) | Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
