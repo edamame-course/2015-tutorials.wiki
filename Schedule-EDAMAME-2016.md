@@ -46,11 +46,10 @@ Enjoy the summer solstice at the lake!
 | 09:00 | [_Lecture_: Overview of amplicon analysis](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
 | 09:45 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan?) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
 | 10:30 | _Break_  | Fresh air, coffee!   |
-| 10:45 | Lecture ([here](https://github.com/edamame-course/2015-tutorials/blob/master/presentations_resources/2015-06-23_Ashley_QIIME.pdf))/[Tutorial: Within-sample Diversity](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md) (Ashley) <br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
-| 11:30 | Open - mini tutorial here?  | Carriage House Classroom   |
+| 10:45 | Lecture ([here](https://github.com/edamame-course/2015-tutorials/blob/master/presentations_resources/2015-06-23_Ashley_QIIME.pdf))/[Lectures: Within-sample and Comparative Diversity](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md) (Ashley) <br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | Lecture ([here](https://github.com/edamame-course/2015-tutorials/blob/master/presentations_resources/2015-06-23_Ashley_QIIME.pdf))/[Tutorial: Comparative diversity](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME3.md) (Ashley) <br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
-| 14:00 | Open for Tutorial - move  "Making and using local BLAST database"s here? | Carriage House Classroom |
+| 13:15 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley/ Tracy / Adina ?)    | Carriage House Classroom   |
+| 14:00 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (TBD)  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball!  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Keynote Lecture:_ TBD | Carriage House Classroom   |
@@ -135,7 +134,7 @@ Enjoy the summer solstice at the lake!
 | 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/rdpstaff/Xander_assembler) (Taylor) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Guest lecture:_ Open - Options = R-ing, PiCrusting, Visualizations, MG-RASTing | Carriage House Classroom   |
-| 15:00 | _Independent Study:_ TAs and instructors available; Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) | Carriage House Classroom   |
+| 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
