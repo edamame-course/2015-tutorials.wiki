@@ -33,8 +33,8 @@ Enjoy the summer solstice at the lake!
 | 13:00 | [_Tutorial_: Introduction to Cloud Computing: Starting an EC2 instance](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md) (Jackson)<br> Co-Instructor TBD Scribe: TBD  | Carriage House Classroom   |
 | 13:30 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) (Jackson?)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom |
 | 14:30 | Break  | SUNSHINE! |
-| 14:45 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley/ Tracy / Adina ?)    | Carriage House Classroom   |
-| 15:30 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (TBD)<br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
+| 14:45 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (TBD)<br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
+| 15:15 | OPEN Tutorial - move AMI here?  (TBD)<br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |
