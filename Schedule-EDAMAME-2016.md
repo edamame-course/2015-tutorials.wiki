@@ -49,6 +49,7 @@ Enjoy the summer solstice at the lake!
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Lecture_: Overview of amplicon analysis](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
 | 14:00 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan?) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
+| 15:00 | [_Lecture_: Comparative and within-sample diversity](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | _Break_  | Fresh air, coffee!   |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Keynote Lecture:_ TBD | Carriage House Classroom   |
