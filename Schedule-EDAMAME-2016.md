@@ -72,14 +72,13 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | _Discussion:_ [Metagenomics 2.0 - McMahon 2014](http://onlinelibrary.wiley.com/doi/10.1111/1758-2229.12253/full); [Overview of metagenome analysis - Sharon et al. 2013](http://genome.cshlp.org/content/23/1/111.full) (Adina ?)|  Carriage House Classroom |
+| 09:00 | _Discussion:_ Metagenomics analyses and workflows
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | [_Tutorial:_ metaG](Insert link)(TBD)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
-| 11:00 | [_Tutorial:_  metaG Metagenome quality trimming?](INSERT LINK) (TBD)<br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
-| 11:15 | [_Tutorial:_ metaG diginorm? not needed with MEGAHIT](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) (TBD)<br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 10:45 | [_Tutorial:_ metaG Sequencing preprocessing, quality control, and trimming] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md)
+| 11:30 | [_Tutorial:_  metaG Metagenomic assembly] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Tutorial:_ Continue: metaG (continue diginorm)](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) (TBD)<br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
-| 15:45 | [_Tutorial:_ metaG (Assembly)](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (TBD) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 13:15 | [_Tutorial:_ Continue: Counting abundances with mapped reads] (TBD)<br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 15:45 | [_Tutorial:_ Binning Approaches](TBD) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
@@ -89,12 +88,12 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Tutorials:_ Making and using local BLAST databases/Benefits of Assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) and [Using APIs to access data in NCBI and MG-RAST](http://adina-howe.readthedocs.org/en/latest/ncbi/) (TBD) <br> Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
+| 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md)  Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (TBD) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Discussion:_ [Misconceptions about 'Omics in microbial ecology - Prosser 2015](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay ?)  | Boat Dock   |
-| 14:30 | [_Tutorial:_ Start metagenome annotation using Prokka](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-26-MG_Annotation_Prokka.md)(TBD) <br> Co-Instructor: TBD; Scribe: TBD | Carriage House Classroom   |
+| 14:30 | [_Tutorial:_ TBD] Classroom   |
 | 15:00 | _Guest Lecture:_ Jay Lennon - ?, Indiana University   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
