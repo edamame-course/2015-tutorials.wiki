@@ -43,14 +43,14 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Lecture_: Overview of amplicon analysis](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
-| 09:45 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan?) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
-| 10:30 | _Break_  | Fresh air, coffee!   |
-| 10:45 | Lecture ([here](https://github.com/edamame-course/2015-tutorials/blob/master/presentations_resources/2015-06-23_Ashley_QIIME.pdf))/[Lectures: Within-sample and Comparative Diversity](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23_QIIME2.md) (Ashley) <br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
+| 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley/ Tracy / Adina ?)    | Carriage House Classroom   |
+| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (TBD)  | Carriage House Classroom   |
+| 10:30 | Break  
+| 11:00 | Automation
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley/ Tracy / Adina ?)    | Carriage House Classroom   |
-| 14:00 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (TBD)  | Carriage House Classroom   |
-| 16:00 | Afternoon Break   | Volleyball!  |
+| 13:15 | [_Lecture_: Overview of amplicon analysis](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
+| 14:00 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan?) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
+| 16:00 | _Break_  | Fresh air, coffee!   |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Keynote Lecture:_ TBD | Carriage House Classroom   |
 
