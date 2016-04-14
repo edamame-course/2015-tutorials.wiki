@@ -68,7 +68,22 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ Schloss Lab ?, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-#### <a name="25"></a> Thursday 14 July 2016  Metagenome Awesomeness Day
+#### <a name="25"></a> Thursday 14 July 2016  R Day
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | [_Tutorial:_ Introduction to ecological analysis in R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart)  <br> Co-Instructor Ashley; Scribe: TBD  |  Carriage House Classroom |
+| 10:30 | _Break_  | Yes!  |
+|10:45 | [_Tutorial:_ More R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart) <br> Co-Instructor Ashley;  Scribe: TBD  | Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Tutorial:_ [Even more R!](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) [R script](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/mvExercise2015.R) (Stuart) <br> Co-Instructor Ashley; Scribe: TBD   | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
+| 18:00 | Dinner: BBQ  | Near Carriage House |
+| 20:00 | _Guest Lecture:_ Stuart Jones - ?, University of Notre Dame| Carriage House Classroom   |
+| 21:30 | Evening firepit | outside Carriage House   |
+
+
+#### <a name="26"></a> Friday 15 July 2016 Metagenome Awesomeness Day
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -84,7 +99,7 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-#### <a name="26"></a> Friday 15 July 2016  More Metagenome awesomeness (?)
+ #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness (?)
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -92,25 +107,13 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (TBD) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Discussion:_ [Misconceptions about 'Omics in microbial ecology - Prosser 2015](http://www.nature.com/nrmicro/journal/vaop/ncurrent/abs/nrmicro3468.html) (Jay ?)  | Boat Dock   |
+| 13:15 | _Discussion:_ PiCRUST?  | Boat Dock   |
 | 14:30 | [_Tutorial:_ TBD] Classroom   |
-| 15:00 | _Guest Lecture:_ Jay Lennon - ?, Indiana University   | Carriage House Classroom |
+| 15:00 | _Guest Lecture:_ , PiCRUST   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
 
-#### <a name="27"></a> Saturday 16 July 2016
-| Time       | Activity        | Location  |
-| ------------- |:-------------:| :-----:|
-| 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Tutorial:_ Introduction to ecological analysis in R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart)  <br> Co-Instructor Ashley; Scribe: TBD  |  Carriage House Classroom |
-| 10:30 | _Break_  | Yes!  |
-|10:45 | [_Tutorial:_ More R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart) <br> Co-Instructor Ashley;  Scribe: TBD  | Carriage House Classroom   |
-| 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ [Even more R!](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) [R script](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/mvExercise2015.R) (Stuart) <br> Co-Instructor Ashley; Scribe: TBD   | Carriage House Classroom   |
-| 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
-| 18:00 | Dinner: BBQ  | Near Carriage House |
-| 20:00 | _Guest Lecture:_ Stuart Jones - ?, University of Notre Dame| Carriage House Classroom   |
-| 21:30 | Evening firepit | outside Carriage House   |
+
 
 #### <a name="28"></a> Sunday 17 July 2016
 | Time       | Activity        | Location  |
