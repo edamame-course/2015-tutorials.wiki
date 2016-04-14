@@ -99,7 +99,9 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
+
  #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness (?)
+
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
