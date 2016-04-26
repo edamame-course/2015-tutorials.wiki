@@ -105,13 +105,13 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md)  Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
+| 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) (Tracy)  Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (TBD) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (Adina) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Discussion:_ PiCRUST?  | Boat Dock   |
+| 13:15 | _Tutorial:_  | Boat Dock   |
 | 14:30 | [_Tutorial:_ TBD] Classroom   |
-| 15:00 | _Guest Lecture:_ , PiCRUST   | Carriage House Classroom |
+| 15:00 | _Guest Lecture:_TBD   | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Hike! |
 | 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
 
@@ -121,12 +121,9 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 09:30 | Brunch | Carriage House Classroom  |
-|10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State) | Carriage House Classroom   |
+| 10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State) | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | Day of rest and reflection  | As you wish   |
-| 18:00 | Dinner: Thai Take-out?  | Carriage House |
-| 20:00 | _Panel Discussion:_ Ask your burning questions about analysis  |Carriage House Classroom|
-| 21:30 | Evening firepit | outside Carriage House   |
+| 13:15 | Day of rest and reflection; dinner on your own | As you wish   |
 
 
 #### <a name="29"></a> Monday 18 July 2016
@@ -135,9 +132,9 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:30 | _Lecture/Demo:_ Ribosomal Database Project (Jim Cole, Michigan State)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/rdpstaff/Xander_assembler) (Taylor) | Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](new tutorial) (Taylor) Co-instructor: Fan; Scribe: | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Guest lecture:_ Open - Options = R-ing, PiCrusting, Visualizations, MG-RASTing | Carriage House Classroom   |
+| 13:15 | _Tutorial:_ Advanced R:  More ecological statistics and visualizations (Ashley) | Carriage House Classroom   |
 | 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
@@ -148,12 +145,12 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | OPEN or maybe MG-Rast or alternative needs more time? |  Carriage House Classroom |
+| 09:30 | MG-Rast or alternative needs more time? |  Carriage House Classroom |
 | 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (TBD) | Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Guest lecture:_ TBD  | Carriage House Classroom   |
+| 13:15 | _Guest lecture/Tutorial:_ TBD  | Carriage House Classroom   |
 | 14:15 | Choose your own adventure! Independent Study with TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Interpretive dance |
 | 18:00 | Dinner  | McCrary Dining Hall   |
