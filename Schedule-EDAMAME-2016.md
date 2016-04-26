@@ -43,12 +43,12 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley)    | Carriage House Classroom   |
-| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (ShadeLab Student - is an hour enough?)  | Carriage House Classroom   |
+| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (ShadeLab Student)  | Carriage House Classroom   |
 | 10:30 | Break  | Carriage House Classroom   |
 | 11:00 | Continue with GitHub (ShadeLab Student)| Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Lecture_: Overview of amplicon analysis](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
-| 14:00 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan?) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
+| 14:00 | [_Tutorial_: Quality checking your (Illumina) data - plus Automation](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan) <br> Co-Instructor Jin?, Scribe: Fan?   | Carriage House Classroom   |
 | 15:00 | [_Lecture_: Comparative and within-sample diversity](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | _Break_  | Fresh air, coffee!   |
 | 18:00 | Dinner  | McCrary Dining Hall   |
@@ -58,14 +58,14 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00      | [_Parallel Tutorials:_ [QIIME] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md) (Ashley) and [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Schloss folk or Tracy) |  Carriage House Classroom |
+| 09:00      | [_Parallel Tutorials:_ [QIIME] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md) (Ashley) and [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss and Tracy) |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ Continue amplicon analysis] | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Tutorial:_ Continue amplicon analysis)  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Guest Lecture:_ Schloss Lab ?, University of Michigan | Carriage House Classroom   |
+| 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 #### <a name="25"></a> Thursday 14 July 2016  R Day
@@ -79,7 +79,7 @@ Enjoy the summer solstice at the lake!
 | 13:15 | _Tutorial:_ [Even more R!](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) [R script](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/mvExercise2015.R) (Stuart) <br> Co-Instructor Ashley; Scribe: TBD   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
 | 18:00 | Dinner: BBQ  | Near Carriage House |
-| 20:00 | _Guest Lecture:_ Stuart Jones - ?, University of Notre Dame| Carriage House Classroom   |
+| 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 
@@ -87,7 +87,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | _Discussion:_ Metagenomics analyses and workflows
+| 09:00 | _Discussion:_ Metagenomics analyses and workflows (Adina)|
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ metaG Sequencing preprocessing, quality control, and trimming] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md)
 | 11:30 | [_Tutorial:_  metaG Metagenomic assembly] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
@@ -100,7 +100,7 @@ Enjoy the summer solstice at the lake!
 | 21:30 | Evening firepit | outside Carriage House   |
 
 
- #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness (?)
+ #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness
 
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
