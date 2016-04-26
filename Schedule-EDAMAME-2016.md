@@ -145,8 +145,8 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | MG-Rast or alternative needs more time? |  Carriage House Classroom |
-| 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (TBD) | Carriage House Classroom |
+| 09:30 | Automated annotations and databases (Adina) |  Carriage House Classroom |
+| 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (Adina's student) | Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
