@@ -42,10 +42,10 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley/ Tracy / Adina ?)    | Carriage House Classroom   |
-| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (TBD)  | Carriage House Classroom   |
-| 10:30 | Break  
-| 11:00 | Automation
+| 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley)    | Carriage House Classroom   |
+| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (ShadeLab Student - is an hour enough?)  | Carriage House Classroom   |
+| 10:30 | Break  | Carriage House Classroom   |
+| 11:00 | Continue with GitHub (ShadeLab Student)| Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Lecture_: Overview of amplicon analysis](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
 | 14:00 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan?) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
