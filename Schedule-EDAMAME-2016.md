@@ -150,18 +150,18 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Guest lecture/Tutorial:_ TBD  | Carriage House Classroom   |
+| 13:15 | _Panel Discussion:_ Ask all your burning questions about analysis | Carriage House Classroom   |
 | 14:15 | Choose your own adventure! Independent Study with TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Interpretive dance |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Lecture:_ TBD (Ashley ?) | Carriage House Classroom   |
+| 20:00 | _Panel Discussion or Guest Lecture or Independent_ TBD  | Carriage House Classroom   |
 
 #### <a name="01"></a> Wednesday 20 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Demo:_ Data visualization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-07-01-VisualizationDemo.md) (Ashley)  - we could replace this with more R-ing, this was not very effective last year (PHINCH didn't work, phyloseq demo was not well prepared - we did it off the cuff  |  Carriage House Classroom |
-| 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Group exercise_: [Exploring and comparing databases](https://github.com/edamame-course/2015-tutorials/blob/master/demos/2015-07-01-database_questions.md)(TBD) - not so awesome, but nice "cool down" activity | Carriage House Classroom  |
+| 09:30 | [_Group exercise:_ Concept maps] (Adina, Ashley) |  Carriage House Classroom |
+| 10:30 | _Break_  | Tea and coffee, please|   |
+| 10:45 | _Group exercise_:(Adina, Ashley)|  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |
